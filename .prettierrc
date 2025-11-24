@@ -1,9 +1,0 @@
-{
-  "trailingComma": "es5",
-  "semi": true,
-  "tabWidth": 1,
-  "printWidth": 120,
-  "endOfLine": "auto",
-  "arrowParens": "always",
-  "plugins": ["prettier-plugin-tailwindcss"]
-}
